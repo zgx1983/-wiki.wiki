@@ -59,7 +59,7 @@ kerberos是为服务提供认证功能的服务，下图是kerberos基本结构�
  * client、service代表cs模式下的用户、服务端，两者通过kerberos服务进行认证，不仅仅是服务端认证客户端，还可以在客户端对服务端进行认证以防止服务欺骗。
  * identity store。可以认为是一个数据库，存储用户及相应凭据信息。
 
-![kerberos结构]( "Optional title")
+[[images/hadoop安全机制/kerberos结构.jpg]]
 
 #### 3.2 认证过程
 
